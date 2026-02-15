@@ -1,0 +1,10 @@
+@import "../../style.scss";
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+
+  /* ❌ removed GIF background */
+  background-color: #f5f5f5; // ✅ fallback clean color
+}

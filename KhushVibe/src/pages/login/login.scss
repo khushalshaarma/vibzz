@@ -1,0 +1,126 @@
+.login {
+  height: 100vh;
+  background: #f4f6fa; // light theme background for whole page
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .card {
+    width: 50%;
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    min-height: 600px;
+    overflow: hidden;
+
+    .left {
+      flex: 1;
+      background-color: #271160; // dark section for animation
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+
+      .animation-wrapper {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .lottie-bg {
+          width: 100%;
+          max-width: 380px;   // slightly bigger
+          height: auto;
+        }
+      }
+
+      .overlay-content {
+        color: white;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+
+        h1 {
+          font-size: 40px;
+          line-height: 45px;
+        }
+
+        p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+
+        .register-btn {
+          width: 60%;
+          margin: 0 auto;
+          padding: 12px;
+          border: none;
+          background-color: #938eef;
+          color: white;
+          font-weight: bold;
+          cursor: pointer;
+          border-radius: 5px;
+          transition: 0.3s ease;
+
+          &:hover {
+            background-color: #7b6eea;
+          }
+        }
+      }
+    }
+
+    .right {
+      flex: 1;
+      padding: 50px;
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      justify-content: center;
+
+      h1 {
+        color: #555;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+        input {
+          border: none;
+          border-bottom: 1px solid lightgray;
+          padding: 20px 10px;
+        }
+
+        button {
+          width: 50%;
+          padding: 10px;
+          border: none;
+          background-color: #938eef;
+          color: white;
+          font-weight: bold;
+          cursor: pointer;
+          border-radius: 5px;
+          transition: 0.3s ease;
+
+          &:hover {
+            background-color: #7b6eea;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* ⬇️ Important: Place this OUTSIDE .login */
+.transition-container {
+  height: 100vh;
+  width: 100vw;
+  background: #f4f6fa;
+  display: flex;
+  align-items: center;   // vertical center
+  justify-content: center; // horizontal center
+}
